@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou Emanuel Natan! 👋
 
-<!--
-**emanuelnatan/emanuelnatan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Python iniciante | Juiz de Fora - MG**
 
-Here are some ideas to get you started:
+Estou começando minha jornada na programação com Python.  
+Aprendendo lógica, análise de dados e automação.  
+Cada projeto que faço me ajuda a evoluir!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias que estou aprendendo
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+## 📂 Meus Projetos
+
+- **[Calculadora em Python](link-do-repo)** – Projeto básico com funções
+- **[Jogo da Forca](link-do-repo)** – Lógica e loops
+- **[Dashboard de Vendas](link-do-repo)** – Usando Streamlit (em breve)
+
+## 📬 Vamos trocar ideia?
+- Cidade: Juiz de Fora, Minas Gerais
+- LinkedIn: 
+- E-mail: emanuelnbalves@yahoo.com.br
+
+Estou aberto a dicas e colaborações! 😊
