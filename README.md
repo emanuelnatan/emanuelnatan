@@ -13,7 +13,7 @@ Cada projeto que faço me ajuda a evoluir!
 
 ## 📂 Meus Projetos
 
-- **[Calculadora em Python](https://github.com/emanuelnatan/calculadora-python.git ))** – Projeto básico com funções
+- **[Calculadora em Python](https://github.com/emanuelnatan/calculadora-python.git )** – Projeto básico com funções
 - **[Jogo da Forca](link-do-repo)** – Lógica e loops
 - **[Dashboard de Vendas](link-do-repo)** – Usando Streamlit (em breve)
 
